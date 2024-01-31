@@ -124,6 +124,7 @@
 - text EnvGetAllMachine()
 - text EnvGetAllProcess()
 - void Sleep(number milliseconds)
+- number ProcessExitst(text name)
 - number GetCurrentProcessId()
 - number GetProcessByName(text name, number index)
 - text GetProcessName(number processId)
