@@ -38,7 +38,7 @@ If you plan to use FSC.Beauty within a .NET application, you can easily add it a
 2. **Add the NuGet Package**:
    - Run the following command in your terminal or command prompt:
      ```bash
-     dotnet add package FSC-Beauty-Compile --version 1.0.0
+     dotnet add package FSC-Beauty-Compile --version 1.0.1
      ```
    - This command adds the FSC.Beauty package to your project.
 
